@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+**/.gradle/
+
+# Build outputs
+build/
+**/build/
+
+# SwiftPM
+.swiftpm/
+
+# macOS
+.DS_Store
