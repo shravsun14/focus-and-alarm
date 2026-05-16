@@ -11,3 +11,7 @@ build/
 
 # macOS
 .DS_Store
+
+# Swift build output
+.build/
+**/.build/
