@@ -1,1 +1,52 @@
 # focus-and-alarm
+
+## Scope and target platforms
+- Android enforcement app intended for Pixel 9a (Android 14+) with on-device scheduling and alarm logic.
+- macOS companion app for Monterey and later, built in SwiftUI.
+- Default target: universal binary for Intel + Apple Silicon (can be narrowed later if needed).
+
+## Android capabilities (core)
+- App blocking uses ADB-enabled provisioning; preferred enforcement is Device Owner with DevicePolicyManager to suspend or hide selected packages.
+- Scheduled re-blocking runs fully offline using local schedules and reasserts on boot and after device time changes.
+- Alarm: exact scheduling with full-screen alarm UI, max volume escalation, continuous vibration pattern, and persistent foreground audio until dismissal.
+- Dismissal requires both ADB connection and scanning two QR/barcodes.
+- Reboot buffer: after device startup, a 10‑minute grace period runs before the alarm restarts at max volume with vibration.
+
+## macOS companion capabilities (core)
+- Configure blocked apps list by reading installed Android packages and displaying human-readable labels.
+- Configure daily time windows for blocking and alarm schedules.
+- “Emergency unlock” flow requires physical USB connection, successful ADB handshake, and presenting two QR/barcodes to scan on Android.
+- Syncs configuration to device and can read back device state for conflict resolution.
+
+## Enforcement mechanism choice
+- Primary: Device Owner provisioning via ADB to enable reliable, non-bypassable app suspension.
+- Fallback (if Device Owner is not possible): Usage Access + Accessibility overlay blocking with reduced guarantees.
+- The Android app should expose a clear status indicator showing which mode is active and any missing privileges.
+
+## Data model and sync flow
+- Canonical configuration lives on macOS and is mirrored on Android.
+- Config fields include:
+  - blockedPackages (package identifiers)
+  - schedules (timezone-aware time windows)
+  - alarm (wake time, ringtone, volume policy, vibration pattern)
+  - unlockWindow (optional temporary disable duration)
+  - qrTokens (two tokens or hashes required to dismiss)
+  - lastUpdatedAt (ISO timestamp for conflict handling)
+- Sync over USB using ADB file transfer into app storage, followed by an explicit import trigger; Android persists in encrypted storage.
+- Conflict strategy: last-write-wins with device state surfaced in macOS UI.
+
+## UI/UX (Tailwind-like aesthetic)
+- Use a compact design system with consistent spacing scale (4/8/12/16/24), rounded corners, and high-contrast typography.
+- Android: Material 3 with custom color tokens, strong shadows, and card-based settings layout.
+- macOS: SwiftUI using a single column “settings” layout with pill-style toggles and section headers.
+
+## Security and safety constraints
+- No network dependency for blocking or alarm behavior.
+- Emergency unlock requires physical USB connection and dual QR/barcode scan to increase friction.
+- Persist blocking state across reboots and time changes; always reassert after boot.
+- Alarm uses foreground service, wake lock, and audio focus to avoid OS silencing; always vibrate.
+
+## Build, test, and deployment
+- Android: build with Gradle (assembleDebug / assembleRelease) and run local unit tests; use minimum SDK suitable for modern alarm/vibration APIs.
+- macOS: build with Xcode on Monterey+; target “Any Mac” for universal binary.
+- Onboarding requires installing Android platform-tools (ADB), enabling USB debugging, and Device Owner provisioning when possible.
