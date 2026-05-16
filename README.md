@@ -10,7 +10,8 @@
 - Scheduled re-blocking runs fully offline using local schedules and reasserts on boot and after device time changes.
 - Alarm: exact scheduling with full-screen alarm UI, max volume escalation, continuous vibration pattern, and persistent foreground audio until dismissal.
 - Dismissal requires both ADB connection and scanning two QR/barcodes.
-- Reboot buffer: after device startup, a 10‑minute grace period runs before the alarm restarts at max volume with vibration.
+- Ensure that force closing the app and archiving doesn't work. Allow powering off the phone (as the next point will occur)
+- Reboot buffer: if the alarm was not dismissed and the phone was switched off, after device startup, a 10‑minute grace period runs before the alarm restarts at max volume with vibration.
 
 ## macOS companion capabilities (core)
 - Configure blocked apps list by reading installed Android packages and displaying human-readable labels.
