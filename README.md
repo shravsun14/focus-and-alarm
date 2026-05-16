@@ -17,6 +17,7 @@
 - Configure blocked apps list by reading installed Android packages and displaying human-readable labels.
 - Configure daily time windows for blocking and alarm schedules.
 - “Emergency unlock” flow requires physical USB connection, successful ADB handshake, and presenting two QR/barcodes to scan on Android.
+- QR/barcode training is initiated from macOS; the Train button opens the Android scanner to learn two codes.
 - Syncs configuration to device and can read back device state for conflict resolution.
 
 ## Enforcement mechanism choice
@@ -51,3 +52,28 @@
 - Android: build with Gradle (assembleDebug / assembleRelease) and run local unit tests; use minimum SDK suitable for modern alarm/vibration APIs.
 - macOS: build with Xcode on Monterey+; target “Any Mac” for universal binary.
 - Onboarding requires installing Android platform-tools (ADB), enabling USB debugging, and Device Owner provisioning when possible.
+
+## Current scaffold status
+- ✅ Monorepo folders created:
+  - `/home/runner/work/focus-and-alarm/focus-and-alarm/android-app`
+  - `/home/runner/work/focus-and-alarm/focus-and-alarm/mac-companion`
+  - `/home/runner/work/focus-and-alarm/focus-and-alarm/shared-spec`
+- ✅ Shared config schema + sample include:
+  - phase-1 app blocking fields
+  - smart-light pre-alarm defaults (6500K, 100% brightness, T-15m)
+  - alarm volume ramp policy fixed to 30 seconds
+- ✅ Android scaffold includes:
+  - alarm scheduling receiver/service skeleton
+  - 30-second low→max volume ramp implementation in `AlarmForegroundService`
+  - blocking mode evaluation skeleton (Device Owner + fallback)
+  - boot/time-change receiver skeleton and dismissal validator
+- ✅ macOS scaffold includes:
+  - Swift package target for companion logic
+  - config, ADB, sync, unlock, and light automation service skeletons
+
+## Local validation commands (scaffold)
+- macOS companion build:
+  - `cd /home/runner/work/focus-and-alarm/focus-and-alarm/mac-companion && swift build`
+- Android scaffold checks (requires Android SDK setup):
+  - `cd /home/runner/work/focus-and-alarm/focus-and-alarm/android-app && ./gradlew tasks`
+  - `cd /home/runner/work/focus-and-alarm/focus-and-alarm/android-app && ./gradlew assembleDebug`

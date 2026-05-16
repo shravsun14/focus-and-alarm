@@ -1,0 +1,38 @@
+{
+  "blockedPackages": [
+    "com.instagram.android",
+    "com.google.android.youtube"
+  ],
+  "schedules": [
+    {
+      "timezone": "Europe/London",
+      "days": [1, 2, 3, 4, 5, 6, 7],
+      "startLocalTime": "09:00",
+      "endLocalTime": "17:00"
+    }
+  ],
+  "alarm": {
+    "wakeTime": "06:30",
+    "ringtoneUri": null,
+    "startVolumePercent": 10,
+    "maxVolumePercent": 100,
+    "rampDurationSeconds": 30,
+    "vibrationPatternMillis": [0, 500, 250, 500]
+  },
+  "unlockWindow": {
+    "durationMinutes": 15
+  },
+  "qrTokens": [
+    "token-1",
+    "token-2"
+  ],
+  "smartLight": {
+    "enabled": true,
+    "provider": "google_home",
+    "preAlarmMinutes": 15,
+    "colorTemperatureKelvin": 6500,
+    "brightnessPercent": 100
+  },
+  "lastUpdatedAt": "2026-05-16T15:00:00Z",
+  "version": 1
+}
