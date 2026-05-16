@@ -8,17 +8,38 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
 
     <application
         android:allowBackup="false"
         android:fullBackupContent="false"
-        android:label="Focus & Alarm"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.FocusAlarm"
         android:supportsRtl="true">
 
         <service
             android:name=".alarm.AlarmForegroundService"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
+
+        <activity
+            android:name=".ui.AlarmActivity"
+            android:exported="false"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+
+        <activity
+            android:name=".ui.QrTrainingActivity"
+            android:exported="true" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
 
         <receiver
             android:name=".boot.BootReceiver"
@@ -35,6 +56,39 @@
             android:name=".alarm.AlarmReceiver"
             android:enabled="true"
             android:exported="false" />
+
+        <receiver
+            android:name=".sync.ConfigImportReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.focusandalarm.action.IMPORT_CONFIG" />
+                <action android:name="com.focusandalarm.action.EXPORT_STATE" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".sync.AdbHandshakeReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.focusandalarm.action.ADB_HANDSHAKE" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".blocking.BlockingReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <receiver
+            android:name=".admin.FocusDeviceAdminReceiver"
+            android:permission="android.permission.BIND_DEVICE_ADMIN"
+            android:exported="true">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin_receiver" />
+        </receiver>
 
     </application>
 </manifest>

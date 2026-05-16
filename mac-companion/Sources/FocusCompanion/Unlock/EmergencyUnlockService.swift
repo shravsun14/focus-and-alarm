@@ -1,7 +1,9 @@
 import Foundation
 
 struct EmergencyUnlockService {
-    func requestUnlock(adbConnected: Bool, dualScanValidatedByAndroid: Bool) -> Bool {
-        return adbConnected && dualScanValidatedByAndroid
+    private let adb = ADBClient()
+
+    func requestUnlock() -> Bool {
+        return adb.broadcastHandshake()
     }
 }

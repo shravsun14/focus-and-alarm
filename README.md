@@ -17,6 +17,7 @@
 - Configure blocked apps list by reading installed Android packages and displaying human-readable labels.
 - Configure daily time windows for blocking and alarm schedules.
 - “Emergency unlock” flow requires physical USB connection, successful ADB handshake, and presenting two QR/barcodes to scan on Android.
+- QR/barcode training is initiated from macOS; the Train button opens the Android scanner to learn two codes.
 - Syncs configuration to device and can read back device state for conflict resolution.
 
 ## Enforcement mechanism choice

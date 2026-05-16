@@ -20,11 +20,20 @@ struct ScheduleWindow: Codable {
 
 struct AlarmConfig: Codable {
     var wakeTime: String
-    var ringtoneURI: String?
+    var ringtoneUri: String?
     var startVolumePercent: Int
     var maxVolumePercent: Int
     var rampDurationSeconds: Int
     var vibrationPatternMillis: [Int]
+
+    enum CodingKeys: String, CodingKey {
+        case wakeTime
+        case ringtoneUri
+        case startVolumePercent
+        case maxVolumePercent
+        case rampDurationSeconds
+        case vibrationPatternMillis
+    }
 }
 
 struct UnlockWindow: Codable {
