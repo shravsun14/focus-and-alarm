@@ -1,17 +1,12 @@
-# Gradle
-.gradle/
-**/.gradle/
-
-# Build outputs
-build/
-**/build/
-
-# SwiftPM
-.swiftpm/
-
-# macOS
 .DS_Store
-
-# Swift build output
-.build/
-**/.build/
+**/xcuserdata/
+**/*.xcuserstate
+**/DerivedData/
+**/build/
+**/.gradle/
+**/local.properties
+**/.idea/
+focus-and-alarm-main-local-backup.zip
+local-backup-notes.txt
+**/.env
+**/xcuserdata

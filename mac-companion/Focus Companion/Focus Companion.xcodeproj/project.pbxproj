@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C5E93922FB8DD3C0075B23F /* Focus_CompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93912FB8DD3C0075B23F /* Focus_CompanionApp.swift */; };
+		9C5E93942FB8DD3C0075B23F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93932FB8DD3C0075B23F /* ContentView.swift */; };
+		9C5E93962FB8DD3F0075B23F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C5E93952FB8DD3F0075B23F /* Assets.xcassets */; };
+		9C5E93992FB8DD3F0075B23F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C5E93982FB8DD3F0075B23F /* Preview Assets.xcassets */; };
+		9C5E93A42FB8DD400075B23F /* Focus_CompanionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93A32FB8DD400075B23F /* Focus_CompanionTests.swift */; };
+		9C5E93AE2FB8DD400075B23F /* Focus_CompanionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93AD2FB8DD400075B23F /* Focus_CompanionUITests.swift */; };
+		9C5E93B02FB8DD400075B23F /* Focus_CompanionUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93AF2FB8DD400075B23F /* Focus_CompanionUITestsLaunchTests.swift */; };
+		9C5E93CE2FB8DF2F0075B23F /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93CD2FB8DF2F0075B23F /* AppState.swift */; };
+		9C5E93D02FB8DF4B0075B23F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93CF2FB8DF4B0075B23F /* Models.swift */; };
+		9C5E93D22FB8DF600075B23F /* ADBClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93D12FB8DF600075B23F /* ADBClient.swift */; };
+		9C5E93D42FB8DF7E0075B23F /* ConfigSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93D32FB8DF7E0075B23F /* ConfigSyncService.swift */; };
+		9C5E93D62FB8DF970075B23F /* EmergencyUnlockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93D52FB8DF970075B23F /* EmergencyUnlockService.swift */; };
+		9C5E93D82FB8DFB40075B23F /* PreAlarmLightService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5E93D72FB8DFB40075B23F /* PreAlarmLightService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9C5E93A02FB8DD400075B23F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9C5E93862FB8DD3C0075B23F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C5E938D2FB8DD3C0075B23F;
+			remoteInfo = "Focus Companion";
+		};
+		9C5E93AA2FB8DD400075B23F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9C5E93862FB8DD3C0075B23F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9C5E938D2FB8DD3C0075B23F;
+			remoteInfo = "Focus Companion";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9C5E938E2FB8DD3C0075B23F /* Focus Companion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Focus Companion.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E93912FB8DD3C0075B23F /* Focus_CompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus_CompanionApp.swift; sourceTree = "<group>"; };
+		9C5E93932FB8DD3C0075B23F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C5E93952FB8DD3F0075B23F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C5E93982FB8DD3F0075B23F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9C5E939A2FB8DD3F0075B23F /* Focus_Companion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Focus_Companion.entitlements; sourceTree = "<group>"; };
+		9C5E939F2FB8DD400075B23F /* Focus CompanionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Focus CompanionTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E93A32FB8DD400075B23F /* Focus_CompanionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus_CompanionTests.swift; sourceTree = "<group>"; };
+		9C5E93A92FB8DD400075B23F /* Focus CompanionUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Focus CompanionUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E93AD2FB8DD400075B23F /* Focus_CompanionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus_CompanionUITests.swift; sourceTree = "<group>"; };
+		9C5E93AF2FB8DD400075B23F /* Focus_CompanionUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus_CompanionUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		9C5E93CD2FB8DF2F0075B23F /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		9C5E93CF2FB8DF4B0075B23F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9C5E93D12FB8DF600075B23F /* ADBClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ADBClient.swift; sourceTree = "<group>"; };
+		9C5E93D32FB8DF7E0075B23F /* ConfigSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigSyncService.swift; sourceTree = "<group>"; };
+		9C5E93D52FB8DF970075B23F /* EmergencyUnlockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmergencyUnlockService.swift; sourceTree = "<group>"; };
+		9C5E93D72FB8DFB40075B23F /* PreAlarmLightService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreAlarmLightService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C5E938B2FB8DD3C0075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E939C2FB8DD400075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93A62FB8DD400075B23F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C5E93852FB8DD3C0075B23F = {
+			isa = PBXGroup;
+			children = (
+				9C5E93902FB8DD3C0075B23F /* Focus Companion */,
+				9C5E93A22FB8DD400075B23F /* Focus CompanionTests */,
+				9C5E93AC2FB8DD400075B23F /* Focus CompanionUITests */,
+				9C5E938F2FB8DD3C0075B23F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C5E938F2FB8DD3C0075B23F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E938E2FB8DD3C0075B23F /* Focus Companion.app */,
+				9C5E939F2FB8DD400075B23F /* Focus CompanionTests.xctest */,
+				9C5E93A92FB8DD400075B23F /* Focus CompanionUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C5E93902FB8DD3C0075B23F /* Focus Companion */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93912FB8DD3C0075B23F /* Focus_CompanionApp.swift */,
+				9C5E93932FB8DD3C0075B23F /* ContentView.swift */,
+				9C5E93952FB8DD3F0075B23F /* Assets.xcassets */,
+				9C5E939A2FB8DD3F0075B23F /* Focus_Companion.entitlements */,
+				9C5E93972FB8DD3F0075B23F /* Preview Content */,
+				9C5E93CD2FB8DF2F0075B23F /* AppState.swift */,
+				9C5E93CF2FB8DF4B0075B23F /* Models.swift */,
+				9C5E93D12FB8DF600075B23F /* ADBClient.swift */,
+				9C5E93D32FB8DF7E0075B23F /* ConfigSyncService.swift */,
+				9C5E93D52FB8DF970075B23F /* EmergencyUnlockService.swift */,
+				9C5E93D72FB8DFB40075B23F /* PreAlarmLightService.swift */,
+			);
+			path = "Focus Companion";
+			sourceTree = "<group>";
+		};
+		9C5E93972FB8DD3F0075B23F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93982FB8DD3F0075B23F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9C5E93A22FB8DD400075B23F /* Focus CompanionTests */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93A32FB8DD400075B23F /* Focus_CompanionTests.swift */,
+			);
+			path = "Focus CompanionTests";
+			sourceTree = "<group>";
+		};
+		9C5E93AC2FB8DD400075B23F /* Focus CompanionUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9C5E93AD2FB8DD400075B23F /* Focus_CompanionUITests.swift */,
+				9C5E93AF2FB8DD400075B23F /* Focus_CompanionUITestsLaunchTests.swift */,
+			);
+			path = "Focus CompanionUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C5E938D2FB8DD3C0075B23F /* Focus Companion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E93B32FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus Companion" */;
+			buildPhases = (
+				9C5E938A2FB8DD3C0075B23F /* Sources */,
+				9C5E938B2FB8DD3C0075B23F /* Frameworks */,
+				9C5E938C2FB8DD3C0075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Focus Companion";
+			productName = "Focus Companion";
+			productReference = 9C5E938E2FB8DD3C0075B23F /* Focus Companion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9C5E939E2FB8DD400075B23F /* Focus CompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E93B62FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus CompanionTests" */;
+			buildPhases = (
+				9C5E939B2FB8DD400075B23F /* Sources */,
+				9C5E939C2FB8DD400075B23F /* Frameworks */,
+				9C5E939D2FB8DD400075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9C5E93A12FB8DD400075B23F /* PBXTargetDependency */,
+			);
+			name = "Focus CompanionTests";
+			productName = "Focus CompanionTests";
+			productReference = 9C5E939F2FB8DD400075B23F /* Focus CompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9C5E93A82FB8DD400075B23F /* Focus CompanionUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C5E93B92FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus CompanionUITests" */;
+			buildPhases = (
+				9C5E93A52FB8DD400075B23F /* Sources */,
+				9C5E93A62FB8DD400075B23F /* Frameworks */,
+				9C5E93A72FB8DD400075B23F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9C5E93AB2FB8DD400075B23F /* PBXTargetDependency */,
+			);
+			name = "Focus CompanionUITests";
+			productName = "Focus CompanionUITests";
+			productReference = 9C5E93A92FB8DD400075B23F /* Focus CompanionUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C5E93862FB8DD3C0075B23F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					9C5E938D2FB8DD3C0075B23F = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					9C5E939E2FB8DD400075B23F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9C5E938D2FB8DD3C0075B23F;
+					};
+					9C5E93A82FB8DD400075B23F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 9C5E938D2FB8DD3C0075B23F;
+					};
+				};
+			};
+			buildConfigurationList = 9C5E93892FB8DD3C0075B23F /* Build configuration list for PBXProject "Focus Companion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C5E93852FB8DD3C0075B23F;
+			productRefGroup = 9C5E938F2FB8DD3C0075B23F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C5E938D2FB8DD3C0075B23F /* Focus Companion */,
+				9C5E939E2FB8DD400075B23F /* Focus CompanionTests */,
+				9C5E93A82FB8DD400075B23F /* Focus CompanionUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C5E938C2FB8DD3C0075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93992FB8DD3F0075B23F /* Preview Assets.xcassets in Resources */,
+				9C5E93962FB8DD3F0075B23F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E939D2FB8DD400075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93A72FB8DD400075B23F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C5E938A2FB8DD3C0075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93D62FB8DF970075B23F /* EmergencyUnlockService.swift in Sources */,
+				9C5E93CE2FB8DF2F0075B23F /* AppState.swift in Sources */,
+				9C5E93D82FB8DFB40075B23F /* PreAlarmLightService.swift in Sources */,
+				9C5E93D22FB8DF600075B23F /* ADBClient.swift in Sources */,
+				9C5E93942FB8DD3C0075B23F /* ContentView.swift in Sources */,
+				9C5E93922FB8DD3C0075B23F /* Focus_CompanionApp.swift in Sources */,
+				9C5E93D42FB8DF7E0075B23F /* ConfigSyncService.swift in Sources */,
+				9C5E93D02FB8DF4B0075B23F /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E939B2FB8DD400075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93A42FB8DD400075B23F /* Focus_CompanionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C5E93A52FB8DD400075B23F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C5E93B02FB8DD400075B23F /* Focus_CompanionUITestsLaunchTests.swift in Sources */,
+				9C5E93AE2FB8DD400075B23F /* Focus_CompanionUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9C5E93A12FB8DD400075B23F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C5E938D2FB8DD3C0075B23F /* Focus Companion */;
+			targetProxy = 9C5E93A02FB8DD400075B23F /* PBXContainerItemProxy */;
+		};
+		9C5E93AB2FB8DD400075B23F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9C5E938D2FB8DD3C0075B23F /* Focus Companion */;
+			targetProxy = 9C5E93AA2FB8DD400075B23F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9C5E93B12FB8DD400075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9C5E93B22FB8DD400075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		9C5E93B42FB8DD400075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Focus Companion/Focus_Companion.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Focus Companion/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9C5E93B52FB8DD400075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Focus Companion/Focus_Companion.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Focus Companion/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9C5E93B72FB8DD400075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Focus Companion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Focus Companion";
+			};
+			name = Debug;
+		};
+		9C5E93B82FB8DD400075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Focus Companion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Focus Companion";
+			};
+			name = Release;
+		};
+		9C5E93BA2FB8DD400075B23F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Focus Companion";
+			};
+			name = Debug;
+		};
+		9C5E93BB2FB8DD400075B23F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.focuscompanion.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Focus Companion";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C5E93892FB8DD3C0075B23F /* Build configuration list for PBXProject "Focus Companion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E93B12FB8DD400075B23F /* Debug */,
+				9C5E93B22FB8DD400075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E93B32FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus Companion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E93B42FB8DD400075B23F /* Debug */,
+				9C5E93B52FB8DD400075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E93B62FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus CompanionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E93B72FB8DD400075B23F /* Debug */,
+				9C5E93B82FB8DD400075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C5E93B92FB8DD400075B23F /* Build configuration list for PBXNativeTarget "Focus CompanionUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C5E93BA2FB8DD400075B23F /* Debug */,
+				9C5E93BB2FB8DD400075B23F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C5E93862FB8DD3C0075B23F /* Project object */;
+}

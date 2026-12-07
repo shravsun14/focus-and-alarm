@@ -77,3 +77,7 @@
 - Android scaffold checks (requires Android SDK setup):
   - `cd /home/runner/work/focus-and-alarm/focus-and-alarm/android-app && ./gradlew tasks`
   - `cd /home/runner/work/focus-and-alarm/focus-and-alarm/android-app && ./gradlew assembleDebug`
+
+## Current source layout
+
+This repository keeps the Android app and shared configuration described above. The macOS companion includes both the earlier Swift package under `mac-companion/Sources/` and the newer Xcode project under `mac-companion/Focus Companion/`. Open the Xcode project in Xcode to build the newer companion. The Xcode user settings and local backup files are excluded by `.gitignore`.
