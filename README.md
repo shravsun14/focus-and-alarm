@@ -1,4 +1,4 @@
-# focus-and-alarm
+# Focus and Alarm
 
 ## Scope and target platforms
 - Android enforcement app intended for Pixel 9a (Android 14+) with on-device scheduling and alarm logic.
